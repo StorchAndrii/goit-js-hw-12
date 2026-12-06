@@ -1,7 +1,12 @@
+import GLightbox from 'glightbox';
+import 'glightbox/dist/css/glightbox.min.css';
+import iziToast from 'izitoast';
+import 'izitoast/dist/css/iziToast.min.css';
+
 const gallery = document.querySelector('.gallery');
 const loader = document.querySelector('.loader');
 const loadMoreButton = document.querySelector('.load-more');
-const lightbox = window.GLightbox({ selector: '.gallery-link' });
+const lightbox = GLightbox({ selector: '.gallery-link' });
 
 export function createGallery(images) {
   gallery.insertAdjacentHTML(
@@ -48,9 +53,9 @@ export function hideLoadMoreButton() {
 }
 
 export function showError(message) {
-  window.iziToast.error({ message, position: 'topRight' });
+  iziToast.error({ message, position: 'topRight' });
 }
 
 export function showInfo(message) {
-  window.iziToast.info({ message, position: 'topRight' });
+  iziToast.info({ message, position: 'topRight' });
 }
