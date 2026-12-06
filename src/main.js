@@ -54,9 +54,10 @@ async function loadImages(append) {
     }
 
     createGallery(data.hits);
+
     if (currentPage * PER_PAGE < totalHits) {
       showLoadMoreButton();
-    } else if (append) {
+    } else {
       showInfo("We're sorry, but you've reached the end of search results.");
     }
 
