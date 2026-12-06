@@ -14,13 +14,13 @@ body {
 h1 {
   text-align: center;
 }
-.search-form {
+.form {
   display: flex;
   justify-content: center;
   gap: 8px;
   margin: 24px auto;
 }
-.search-form input {
+.form input {
   width: min(360px, 70vw);
   padding: 12px;
   border: 1px solid #808080;
